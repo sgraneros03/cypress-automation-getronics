@@ -1,0 +1,8 @@
+Feature: Device filtering in Movistar Online Store
+
+  Scenario: Filter devices by 128GB memory and price range between 300K and 600K
+    Given the user is on Movistar Online Store
+    When the user applies the memory filter "128GB"
+    And applies the price filter between 300K and 600K
+    Then the store should display the list of devices that match the filters
+    And the user should see the total number of filtered devices

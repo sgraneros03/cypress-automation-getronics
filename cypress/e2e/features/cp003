@@ -1,0 +1,9 @@
+Feature: Installment validation for device purchase
+
+  Scenario: Verify that the third device in the list does not offer 60 installments with Credicoop Visa
+    Given the user is on Movistar Online Store
+    When the user selects the third device from the product list
+    And opens the installment options
+    And selects the bank "Credicoop"
+    And selects the card "Visa"
+    Then the installment options should not include a 60-installment plan

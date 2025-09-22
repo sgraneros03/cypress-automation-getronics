@@ -1,0 +1,27 @@
+{
+  "name": "cypress_automation",
+  "version": "1.0.0",
+  "description": "Proyecto de pruebas automatizadas con Cypress",
+  "main": "cypress.config.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:cp001": "cypress run --spec 'cypress/e2e/cp001.cy.js'",
+    "test:all": "cypress run --spec 'cypress/e2e/*.cy.js'"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "qa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.2.0",
+    "cypress-cucumber-preprocessor": "^4.3.1",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.0.0",
+    "mochawesome-report-generator": "^6.3.0"
+  }
+}

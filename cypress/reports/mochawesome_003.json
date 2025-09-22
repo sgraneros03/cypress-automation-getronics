@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-09-22T00:52:17.252Z",
+    "end": "2025-09-22T00:52:59.255Z",
+    "duration": 42003,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "1260324f-7a05-4fc0-94a6-d4afdce7485d",
+      "title": "",
+      "fullFile": "cypress\\e2e\\e2ecp004\\CP004.cy.js",
+      "file": "cypress\\e2e\\e2ecp004\\CP004.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "97bf36a4-e10d-4a33-9cbf-6190248a9cc6",
+          "title": "CP004 - Agregar un accesorio al carrito",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Verify that a Samsung accessory can be filtered and added to the shopping cart",
+              "fullTitle": "CP004 - Agregar un accesorio al carrito Verify that a Samsung accessory can be filtered and added to the shopping cart",
+              "timedOut": null,
+              "duration": 41604,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_HomePage.default.visit();\n_AccessoriesPage.default.navigateToAccessories();\n_AccessoriesPage.default.openFilters();\n_AccessoriesPage.default.applyPriceFilter();\n_AccessoriesPage.default.openFilters();\n_AccessoriesPage.default.applyBrandFilter('49');\n_AccessoriesPage.default.selectProduct('Samsung Galaxy Buds3');\ncy.get('#swatch_attribute_card').then($el => {\n  if ($el.length) {\n    cy.wrap($el).click();\n  }\n});\n_AccessoriesPage.default.addToCart();\ncy.get('.showcart .counter-number').should('contain.text', '1');",
+              "err": {},
+              "uuid": "50d71aa0-7491-4bb0-845e-5a2ca32dbd14",
+              "parentUUID": "97bf36a4-e10d-4a33-9cbf-6190248a9cc6",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "50d71aa0-7491-4bb0-845e-5a2ca32dbd14"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 41604,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}

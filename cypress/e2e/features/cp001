@@ -1,0 +1,8 @@
+Feature: Installment validation for device purchase
+
+  Scenario: Verify that Samsung Galaxy A15 can be paid in 3 interest-free installments
+    Given the user is on Movistar Online Store
+    When the user searches for "Samsung Galaxy A15"
+    And opens the product detail page
+    And views the installment options
+    Then the product should display the option to pay in 3 interest-free installments

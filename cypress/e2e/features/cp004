@@ -1,0 +1,11 @@
+Feature: Add accessory to cart in Movistar Online Store
+
+  Scenario: Verify that a Samsung accessory can be filtered and added to the shopping cart
+    Given the user is on Movistar Online Store
+    When the user navigates to the "Accessories" section
+    And applies the price filter between 300K and 600K
+    And applies the brand filter "Samsung"
+    And selects the product "Samsung Galaxy Buds3"
+    And chooses the card option if required
+    And adds the product to the shopping cart
+    Then the product should appear in the shopping cart with the correct quantity

@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-09-22T00:51:45.758Z",
+    "end": "2025-09-22T00:51:54.133Z",
+    "duration": 8375,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "a2dfbc53-72ae-40d8-b472-23d9637cc1f7",
+      "title": "",
+      "fullFile": "cypress\\e2e\\e2ecp002\\CP002.cy.js",
+      "file": "cypress\\e2e\\e2ecp002\\CP002.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b57cb342-fdf0-4380-a09d-22f0c80b3387",
+          "title": "Filter devices by 128GB memory and price range between 300K and 600K",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Debe filtrar por 128gb y entre 300mil a 600mil pesos",
+              "fullTitle": "Filter devices by 128GB memory and price range between 300K and 600K Debe filtrar por 128gb y entre 300mil a 600mil pesos",
+              "timedOut": null,
+              "duration": 7958,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "_HomePage.default.visit();\ncy.get('strong.block-subtitle.filter-subtitle').contains('Filtrar').click({\n  force: true\n});\n_FilterPage.default.openMemoryFilter();\n_FilterPage.default.selectMemory('128GB');\ncy.get('strong.block-subtitle.filter-subtitle').contains('Filtrar').click({\n  force: true\n});\n_FilterPage.default.openPriceFilter();\n_FilterPage.default.selectPriceRange('323');\ncy.get('#maincontent .total-products p').should('have.text', 'Mostrando 2 equipos');",
+              "err": {},
+              "uuid": "5b809873-a4f9-4ce3-96d2-c197d3a55909",
+              "parentUUID": "b57cb342-fdf0-4380-a09d-22f0c80b3387",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "5b809873-a4f9-4ce3-96d2-c197d3a55909"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 7958,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.0"
+    }
+  }
+}
